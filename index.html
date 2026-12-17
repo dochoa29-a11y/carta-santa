@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mi carta para Santa 🎅🏻</title>
+  <meta name="description" content="Una carta de Navidad muy especial, con mi lista de deseos.">
+  <meta name="theme-color" content="#F6CFDA">
+
+  <!-- Vista previa al compartir por WhatsApp -->
+  <meta property="og:title" content="¡Hola, Santa! 🎅🏻">
+  <meta property="og:description" content="Esta es mi carta para Navidad. 🎄">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://dochoa29-a11y.github.io/carta-santa/assets/images/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://dochoa29-a11y.github.io/carta-santa/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/decorations/regalo.webp" type="image/webp">
+
+  <!-- Tipografías: Cookie (títulos manuscritos) + Mali (texto de imprenta manual) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cookie&family=Mali:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="assets/decorations/cascanueces-izq.webp">
+  <link rel="preload" as="image" href="assets/decorations/cascanueces-der.webp">
+  <link rel="stylesheet" href="css/styles.css?v=6">
+</head>
+<body>
+  <a class="skip-link" href="#app">Saltar al contenido</a>
+
+  <!-- ================= SVG SPRITE (iconos y adornos) ================= -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-bow" viewBox="0 0 64 40">
+      <path d="M32 18c-6-9-20-17-26-11-5 5 2 15 12 14 6 0 11-2 14-3z" />
+      <path d="M32 18c6-9 20-17 26-11 5 5-2 15-12 14-6 0-11-2-14-3z" />
+      <path d="M30 19l-11 19 7-2 3 4 4-19zM34 19l11 19-7-2-3 4-4-19z" />
+      <ellipse cx="32" cy="19" rx="5" ry="5.2" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 0c.8 6.4 4.6 10.6 12 12-7.4 1.4-11.2 5.6-12 12-.8-6.4-4.6-10.6-12-12C7.4 10.6 11.2 6.4 12 0z" />
+    </symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+        <path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7" />
+        <path d="M9.5 3.8L12 6l2.5-2.2M9.5 20.2L12 18l2.5 2.2M4 10.2l3.2-.8-.9-3.2M20 13.8l-3.2.8.9 3.2M4 13.8l3.2.8-.9 3.2M20 10.2l-3.2-.8.9-3.2" />
+      </g>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.6 4.5c2.2 0 3.8 1.3 5.4 3.2 1.6-1.9 3.2-3.2 5.4-3.2 3.6 0 5.7 3.8 4.2 7.2C19.5 16.4 12 21 12 21z" />
+    </symbol>
+    <symbol id="i-quill" viewBox="0 0 64 64">
+      <path d="M58 4C40 6 24 18 16 38l-4 10 4-2C28 40 44 26 58 4z" fill="#FFF8F2" stroke="#B9577A" stroke-width="2" stroke-linejoin="round" />
+      <path d="M52 10C40 18 28 30 18 44" fill="none" stroke="#E7849F" stroke-width="1.6" stroke-linecap="round" />
+      <path d="M24 26l6 1M28 21l7 1M33 16l7 0M20 33l5 2" stroke="#F2A9BD" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M16 46l-9 14 2 1 11-12z" fill="#8E2F4F" />
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-back" viewBox="0 0 24 24">
+      <path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="i-envelope" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2" /><path d="M3.5 7l8.5 6.5L20.5 7" /></g>
+    </symbol>
+    <symbol id="i-fast" viewBox="0 0 24 24">
+      <path d="M4 6l7 6-7 6zM12 6l7 6-7 6z" fill="currentColor" />
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></g>
+    </symbol>
+    <!-- Iconos de las instrucciones -->
+    <symbol id="ic-shuffle" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="20" width="16" height="16" rx="2.5"/><path d="M6 25h16M14 20v16"/><rect x="26" y="12" width="16" height="16" rx="2.5" transform="rotate(10 34 20)"/><path d="M27 17l15 2.6M35.4 12.4l-2.8 15.8"/><path d="M12 14c2-5 8-7 12-4"/><path d="M22 7l2 3-3.6 1"/></g></symbol>
+    <symbol id="ic-bag" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16h28l-2 26H12z"/><path d="M18 20v-6a6 6 0 0 1 12 0v6"/><path d="M24 34c-3-2-6-4-6-7a3 3 0 0 1 6-1 3 3 0 0 1 6 1c0 3-3 5-6 7z"/></g></symbol>
+    <symbol id="ic-letter" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="12" width="36" height="25" rx="3"/><path d="M7 14l17 13 17-13"/><path d="M24 33c-2-1.4-4-2.8-4-4.6a2 2 0 0 1 4-.6 2 2 0 0 1 4 .6c0 1.8-2 3.2-4 4.6z" fill="currentColor"/></g></symbol>
+    <symbol id="ic-lock" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="21" width="28" height="21" rx="4"/><path d="M16 21v-6a8 8 0 0 1 16 0v6"/><path d="M24 36c-3-2-5.5-3.8-5.5-6a2.6 2.6 0 0 1 5.5-.8 2.6 2.6 0 0 1 5.5.8c0 2.2-2.5 4-5.5 6z" fill="currentColor"/></g></symbol>
+    <symbol id="ic-tag" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6h16v16L22 40a3 3 0 0 1-4.2 0L8 30.2A3 3 0 0 1 8 26z"/><circle cx="33" cy="13" r="2.6"/><path d="M17 29l8-8M21 33l4-4"/></g></symbol>
+    <symbol id="ic-truck" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h24v20H4zM28 21h8l6 7v6H28z"/><circle cx="12" cy="36" r="4" fill="#FFF8F0"/><circle cx="35" cy="36" r="4" fill="#FFF8F0"/><path d="M11 21l3 3 6-6"/></g></symbol>
+  </svg>
+
+  <!-- ================= CAPA DE ESFERAS Y COPOS CAYENDO ================= -->
+  <div class="fall-layer" id="fallLayer" aria-hidden="true"></div>
+
+  <!-- ================= NAVEGACIÓN SUPERIOR ================= -->
+  <header class="topbar" id="topbar" hidden>
+    <button class="topbar__back" type="button" data-action="back" aria-label="Volver a la pantalla anterior">
+      <svg class="ico"><use href="#i-back"/></svg><span>Volver</span>
+    </button>
+    <nav class="steps" aria-label="Recorrido de la carta">
+      <ol>
+        <li><button type="button" data-go="portada" aria-label="Portada"><span class="steps__dot"></span><span class="steps__label">Portada</span></button></li>
+        <li><button type="button" data-go="carta" aria-label="La carta"><span class="steps__dot"></span><span class="steps__label">Carta</span></button></li>
+        <li><button type="button" data-go="instrucciones" aria-label="Instrucciones"><span class="steps__dot"></span><span class="steps__label">Instrucciones</span></button></li>
+        <li><button type="button" data-go="wishlist" aria-label="Mi wishlist"><span class="steps__dot"></span><span class="steps__label">Wishlist</span></button></li>
+      </ol>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1">
+
+    <!-- ============ SECCIÓN 1 · PORTADA ============ -->
+    <section class="screen screen--cover is-active" id="portada" data-screen="portada" aria-labelledby="coverTitle">
+      <div class="cover__ornaments" aria-hidden="true">
+        <img class="hang hang--1" src="assets/decorations/esfera-colgante.webp" alt="">
+        <img class="hang hang--2" src="assets/decorations/esfera-colgante.webp" alt="">
+        <img class="hang hang--3" src="assets/decorations/esfera-colgante.webp" alt="">
+      </div>
+
+      <div class="cover__stage">
+        <img class="nutcracker nutcracker--left" src="assets/decorations/cascanueces-izq.webp" alt="" aria-hidden="true">
+
+        <div class="cover__card">
+          <svg class="cover__bow" aria-hidden="true"><use href="#i-bow"/></svg>
+          <p class="cover__eyebrow"><svg class="ico ico--star"><use href="#i-star"/></svg> Navidad 2026 <svg class="ico ico--star"><use href="#i-star"/></svg></p>
+          <h1 class="cover__title" id="coverTitle">
+            ¡Hola, Santa!
+          </h1>
+          <p class="cover__subtitle">Esta es mi carta para Navidad. 🎄</p>
+          <button class="btn btn--primary btn--big" type="button" data-go="carta" id="openLetterBtn">
+            <svg class="ico"><use href="#i-envelope"/></svg>
+            Abrir mi carta
+          </button>
+          <p class="cover__hint">Toca el botón para comenzar ✨</p>
+        </div>
+
+        <img class="nutcracker nutcracker--right" src="assets/decorations/cascanueces-der.webp" alt="" aria-hidden="true">
+      </div>
+
+      <div class="cover__twinkles" aria-hidden="true">
+        <svg class="twinkle t1"><use href="#i-star"/></svg>
+        <svg class="twinkle t2"><use href="#i-star"/></svg>
+        <svg class="twinkle t3"><use href="#i-star"/></svg>
+        <svg class="twinkle t4"><use href="#i-star"/></svg>
+        <svg class="twinkle t5"><use href="#i-star"/></svg>
+        <svg class="twinkle t6"><use href="#i-star"/></svg>
+      </div>
+      <div class="snow-ground" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ SECCIÓN 2 · LA CARTA ============ -->
+    <section class="screen screen--letter" id="carta" data-screen="carta" aria-labelledby="letterTitle" hidden>
+      <div class="screen__inner">
+        <header class="section-head">
+          <p class="section-head__eyebrow">Polo Norte · Correo especial</p>
+          <h2 class="section-head__title" id="letterTitle">Mi carta para Santa</h2>
+          <p class="section-head__meta" aria-live="polite"><span id="pageCounter">Pergamino 1 de 7</span></p>
+          <div class="page-dots" id="pageDots" aria-hidden="true"></div>
+        </header>
+
+        <div class="scroll-wrap">
+          <article class="scroll" id="letterScroll" aria-describedby="pageCounter">
+            <div class="scroll__roll scroll__roll--top" aria-hidden="true"></div>
+            <div class="scroll__paper">
+              <svg class="scroll__corner scroll__corner--tl" aria-hidden="true"><use href="#i-bow"/></svg>
+              <!-- Texto accesible completo de la página actual -->
+              <div class="sr-only" id="letterA11y"></div>
+              <div class="scroll__text typed" id="letterText" aria-hidden="true"></div>
+              <svg class="quill" id="quill" aria-hidden="true"><use href="#i-quill"/></svg>
+            </div>
+            <div class="scroll__roll scroll__roll--bottom" aria-hidden="true"></div>
+          </article>
+          <img class="scroll-wrap__gift" src="assets/decorations/regalo.webp" alt="" aria-hidden="true">
+        </div>
+
+        <div class="letter-controls" id="letterControls">
+          <button class="btn btn--ghost btn--small" type="button" id="prevPageBtn" hidden>
+            <svg class="ico"><use href="#i-back"/></svg> Anterior
+          </button>
+          <button class="btn btn--ghost btn--small" type="button" id="fastBtn" aria-pressed="false">
+            <svg class="ico"><use href="#i-fast"/></svg> <span>Escribir más rápido</span>
+          </button>
+          <button class="btn btn--ghost btn--small" type="button" id="skipBtn">
+            <svg class="ico"><use href="#i-eye"/></svg> Mostrar todo
+          </button>
+          <button class="btn btn--primary" type="button" id="nextPageBtn" hidden>
+            Continuar <svg class="ico"><use href="#i-arrow"/></svg>
+          </button>
+        </div>
+
+        <!-- Final de la carta: la galleta señala el botón -->
+        <div class="letter-finale" id="letterFinale" hidden>
+          <p class="letter-finale__text">¡La carta está lista!<br><span>Ahora viene lo mejor…</span></p>
+          <div class="letter-finale__row">
+            <div class="gingerbread">
+              <div class="gingerbread__bubble">¡Por aquí, Santa!</div>
+              <img src="assets/decorations/galleta-jengibre.webp" alt="" aria-hidden="true">
+              <svg class="gingerbread__arrow" viewBox="0 0 60 30" aria-hidden="true"><path d="M2 20C18 6 34 4 52 14" /><path d="M44 6l9 8-11 3" /></svg>
+            </div>
+            <button class="btn btn--primary btn--big btn--glow" type="button" data-go="instrucciones" id="wishlistBtn">
+              <svg class="ico"><use href="#i-heart"/></svg>
+              Mi wishlist
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECCIÓN 3 · INSTRUCCIONES ============ -->
+    <section class="screen screen--rules" id="instrucciones" data-screen="instrucciones" aria-labelledby="rulesTitle" hidden>
+      <div class="screen__inner">
+        <div class="rules-santa" aria-hidden="true">
+          <img src="assets/decorations/santa.webp" alt="">
+        </div>
+
+        <article class="parchment rules" id="rulesParchment">
+          <p class="rules__stop" id="rulesStop"></p>
+          <h2 class="rules__title" id="rulesTitle"></h2>
+          <div class="rules__divider" aria-hidden="true"><span></span><svg><use href="#i-heart"/></svg><span></span></div>
+          <p class="rules__intro" id="rulesIntro"></p>
+          <ol class="rules__list" id="rulesList"></ol>
+          <div class="rules__remember" id="rulesRemember"></div>
+          <div class="rules__outro" id="rulesOutro"></div>
+        </article>
+
+        <div class="rules-cta">
+          <img class="rules-cta__house" src="assets/decorations/casita.webp" alt="" aria-hidden="true">
+          <button class="btn btn--primary btn--big btn--glow" type="button" data-go="wishlist" id="discoverBtn">
+            <svg class="ico"><use href="#i-star"/></svg>
+            Descubrir mis regalos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECCIÓN 4 · WISHLIST ============ -->
+    <section class="screen screen--wishlist" id="wishlist" data-screen="wishlist" aria-labelledby="wishTitle" hidden>
+      <div class="screen__inner screen__inner--wide">
+        <header class="wish-hero">
+          <img class="wish-hero__deco wish-hero__deco--gift" src="assets/decorations/regalo.webp" alt="" aria-hidden="true">
+          <img class="wish-hero__deco wish-hero__deco--gift-right" src="assets/decorations/regalo.webp" alt="" aria-hidden="true">
+          <p class="section-head__eyebrow">Para el taller de los elfos</p>
+          <h2 class="section-head__title" id="wishTitle">Mi lista de regalos</h2>
+          <p class="wish-hero__lead">Once opciones para <strong>escoger, combinar</strong> y armar muchos paqueticos, más <strong>dos regalos obligatorios</strong> al final. 🎁</p>
+
+          <div class="santa-progress" id="santaProgress">
+            <svg class="ico"><use href="#i-check"/></svg>
+            <span id="progressText">Lista de Santa: 0 regalos marcados</span>
+            <span class="santa-progress__bar"><span id="progressBar"></span></span>
+          </div>
+        </header>
+
+        <div class="notes">
+          <div class="note note--rule">
+            <span class="note__tag">Regla de las gift cards</span>
+            <p id="giftCardRule"></p>
+          </div>
+          <div class="note note--soft">
+            <span class="note__tag">Sobre los precios</span>
+            <p>Los precios están en <strong>pesos colombianos (COP)</strong> y son <strong>aproximados</strong>: pueden cambiar según la tienda y las promociones.</p>
+          </div>
+        </div>
+
+        <div class="gift-grid" id="giftGrid"></div>
+
+        <section class="mandatory" aria-labelledby="mandatoryTitle">
+          <div class="mandatory__head">
+            <span class="seal" aria-hidden="true"><svg><use href="#i-heart"/></svg></span>
+            <h3 class="mandatory__title" id="mandatoryTitle">Los dos regalos obligatorios</h3>
+            <p class="mandatory__lead"><strong>No negociables</strong> y sin valor monetario: su importancia está en lo que representan. Tienes que cumplirlos <strong>sí o sí.</strong> ❤️</p>
+          </div>
+          <div class="mandatory__grid" id="mandatoryGrid"></div>
+        </section>
+
+        <footer class="wish-footer">
+          <p class="wish-footer__script">¡Que comience el trabajo en el Polo Norte!</p>
+          <p class="wish-footer__text">Recuerda: cada regalito, en su propia bolsita y con su cartita. 🎄</p>
+          <div class="wish-footer__actions">
+            <button class="btn btn--ghost" type="button" data-go="carta">Volver a leer la carta</button>
+            <button class="btn btn--ghost" type="button" data-go="instrucciones">Ver las instrucciones</button>
+            <button class="btn btn--primary" type="button" id="toTopBtn">Volver arriba ↑</button>
+          </div>
+          <p class="wish-footer__sign">Con mucho cariño, tu niña de Navidad. 🎄❤️</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= TRANSICIÓN ENTRE PANTALLAS ================= -->
+  <div class="veil" id="veil" aria-hidden="true">
+    <div class="veil__panel veil__panel--left"></div>
+    <div class="veil__panel veil__panel--right"></div>
+    <svg class="veil__bow"><use href="#i-bow"/></svg>
+  </div>
+
+  <div class="sr-only" aria-live="polite" id="announcer"></div>
+
+  <script src="js/data.js?v=6" defer></script>
+  <script src="js/main.js?v=6" defer></script>
+</body>
+</html>

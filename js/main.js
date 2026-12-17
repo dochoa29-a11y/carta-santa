@@ -522,7 +522,7 @@
   const Wishlist = (function () {
     const KEY = 'carta-santa-conseguidos';
     const checked = new Set(JSON.parse(localStorage.getItem(KEY) || '[]'));
-    const swatches = { Hielo: '#E8EEF1', Espiga: '#D9BC8C', Negro: '#2C2729' };
+    const swatches = { Pimiento: '#7A1F35', Hielo: '#E8EEF1', Espiga: '#D9BC8C', Negro: '#2C2729' };
     const total = DATA.gifts.length + DATA.mandatory.length;
     let observer = null;
 

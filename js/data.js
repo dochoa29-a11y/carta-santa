@@ -191,7 +191,7 @@ window.CARTA = (function () {
       imgPos: '50% 72%',
       alt: 'Llavero de conejo de pelo, foto de referencia',
       name: 'Llavero Suspiro de Mario Hernández',
-      variant: 'El conejito · colores Hielo, Espiga o Negro',
+      variant: 'El conejito · de preferencia color Pimiento',
       price: { label: '$129.000 COP', note: '≈ $116.000 COP con el 10 % de descuento', approx: true },
       store: 'Mario Hernández',
       link: { url: 'https://www.mariohernandez.com.co/suspiro', label: 'Ver los Suspiro' },
@@ -205,8 +205,9 @@ window.CARTA = (function () {
           'Cada llavero es diferente porque **es una pieza artesanal**, así que debes ver todos y escoger **el que más te recuerde a mí.**',
           'Me gustan los que son **más gorditos y con orejas grandes.**'
         ] },
-        { label: 'Colores disponibles', chips: ['Hielo', 'Espiga', 'Negro'],
-          text: 'No tengo preferencia por ningún color: elige el que más pegue conmigo, sé que lo harás con amor. Solo quiero que sea **gordito y con orejas grandes.**' },
+        { label: 'Colores disponibles', chips: ['Pimiento', 'Hielo', 'Espiga', 'Negro'],
+          text: '**De preferencia, el Pimiento**, que es como un vinotinto y acaba de llegar a la tienda. Solo quiero que sea **gordito y con orejas grandes.**' },
+        { label: 'Nota extra: ya hay uno apartado 🐰', important: true, text: 'En la tienda Mario Hernández del **centro comercial La Quinta** hay un conejo **gordito y orejón** en tono **Pimiento**, **apartado a mi nombre.** ¡Pregunta por él!' },
         { label: 'Nota', text: 'La foto es solo de referencia.' }
       ]
     },
